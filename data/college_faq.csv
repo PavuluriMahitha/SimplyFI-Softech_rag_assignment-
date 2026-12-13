@@ -1,0 +1,66 @@
+id,category,question,answer
+1,General,What is the name of the college?,The college is Northbridge College of Engineering.
+2,General,When was Northbridge College of Engineering established?,Northbridge College of Engineering was established in 1998.
+3,General,What are the college office working hours?,"The college office is open Monday to Saturday from 9:00 AM to 5:00 PM. It is closed on Sundays, public holidays and the second Saturday of each month."
+4,General,How can I contact the college?,You can email info@northbridge.example.edu or visit the front office in the Administration Block during working hours.
+5,General,What are the class timings?,"Classes run Monday to Friday from 9:30 AM to 4:30 PM, with a lunch break from 12:45 PM to 1:30 PM."
+6,Admissions,Which undergraduate courses are offered?,"The college offers four-year B.Tech programmes in Computer Science and Engineering, Electronics and Communication Engineering, Electrical and Electronics Engineering, Mechanical Engineering and Civil Engineering."
+7,Admissions,Which postgraduate courses are offered?,"The college offers M.Tech in Computer Science and Engineering and in VLSI Design, and an MBA programme. Each is a two-year course."
+8,Admissions,What is the eligibility for B.Tech admission?,"Applicants must have passed Class 12 with Physics, Chemistry and Mathematics with at least 50 percent aggregate marks and hold a valid entrance exam rank."
+9,Admissions,What is the intake for Computer Science and Engineering?,The B.Tech Computer Science and Engineering programme has an intake of 180 seats.
+10,Admissions,Is lateral entry available?,Yes. Diploma holders can join directly in the second year of B.Tech through lateral entry.
+11,Admissions,Which documents are required at the time of admission?,"Bring your Class 10 and Class 12 mark sheets, transfer certificate, entrance rank card, identity proof, four passport-size photographs and, if applicable, caste and income certificates."
+12,Admissions,When do admissions open?,"Admissions open in June each year, and classes for first-year students begin in August."
+13,Admissions,Is there a management quota?,Yes. A portion of seats is filled under the management quota. Contact the admissions office for current availability.
+14,Fees,What is the annual tuition fee for B.Tech?,The annual B.Tech tuition fee is INR 95000.
+15,Fees,What is the annual tuition fee for the MBA programme?,The annual MBA tuition fee is INR 70000.
+16,Fees,Can tuition fees be paid in instalments?,"Yes. Tuition fees can be paid in two instalments, the first by 31 August and the second by 31 January."
+17,Fees,What is the penalty for late fee payment?,A late fee of INR 50 per day is charged after the due date.
+18,Fees,Which payment methods are accepted for fees?,"Fees can be paid through the student portal using UPI, net banking or debit card, or by demand draft at the accounts office."
+19,Fees,What is the fee refund policy?,"Students who withdraw before classes begin receive a refund of tuition fees after a deduction of INR 1000. After classes begin, refunds follow university regulations."
+20,Scholarships,Are merit scholarships available?,Yes. Students who score 85 percent or above in the previous academic year receive a 20 percent tuition fee waiver.
+21,Scholarships,Is there financial aid for economically weaker students?,Yes. Students with an annual family income below INR 250000 can apply for the college need-based scholarship of INR 20000 per year.
+22,Scholarships,What is the last date to apply for scholarships?,Scholarship applications must be submitted by 30 September each year.
+23,Scholarships,Do sports achievers get any fee concession?,Students who have represented their state or country in sports can receive a tuition fee concession of up to 25 percent.
+24,Hostel,Does the college provide hostel facilities?,"Yes. There are separate hostels for boys and girls inside the campus, with a total capacity of 600 students."
+25,Hostel,What is the hostel fee?,"The annual hostel fee, including meals, is INR 75000."
+26,Hostel,What are the hostel entry timings?,Hostel residents must return by 9:00 PM. Late entry requires written permission from the warden.
+27,Hostel,Is Wi-Fi available in the hostel?,Yes. Wi-Fi is available in all hostel blocks from 6:00 AM to 11:30 PM.
+28,Hostel,Are visitors allowed in the hostel?,"Parents and registered guardians may visit on Sundays between 10:00 AM and 5:00 PM. Visitors are not allowed inside student rooms."
+29,Transport,Is college bus transport available?,Yes. College buses operate on 12 routes covering the town and nearby villages.
+30,Transport,What is the college bus fee?,The annual bus fee ranges from INR 12000 to INR 22000 depending on the distance of the boarding point.
+31,Library,What are the library timings?,The central library is open from 8:30 AM to 8:00 PM on working days and from 9:00 AM to 1:00 PM on Sundays.
+32,Library,How many books can a student borrow?,A student can borrow up to four books at a time for 14 days.
+33,Library,What is the fine for returning library books late?,The library fine is INR 5 per book per day.
+34,Library,Does the library offer digital resources?,"Yes. Students can access e-journals and e-books through the digital library section, which has 40 computers."
+35,Academics,What is the minimum attendance requirement?,Students need at least 75 percent attendance in each semester to be eligible for the end-semester examinations.
+36,Academics,Can attendance shortage be condoned?,"Attendance between 65 and 75 percent may be condoned on medical grounds with a valid certificate and a fee of INR 500. Below 65 percent, the student is detained."
+37,Academics,How many semesters are there in the B.Tech programme?,"The B.Tech programme has eight semesters, two per academic year."
+38,Academics,How are students evaluated?,Each theory subject carries 30 marks of internal assessment and 70 marks for the end-semester examination.
+39,Academics,What are the minimum pass marks?,A student needs at least 40 percent in the end-semester examination and 40 percent in total to pass a subject.
+40,Academics,Is an internship compulsory?,Yes. B.Tech students must complete an internship of at least eight weeks before the final semester.
+41,Examinations,When are the end-semester examinations held?,End-semester examinations are usually held in November-December and April-May.
+42,Examinations,How can I apply for revaluation?,Submit the revaluation form at the examination cell within 15 days of the result announcement with a fee of INR 800 per subject.
+43,Examinations,What happens if I fail a subject?,You can clear the subject by writing the supplementary examination when it is next conducted.
+44,Examinations,What should I carry to the examination hall?,Carry your hall ticket and college identity card. Mobile phones and smartwatches are not allowed.
+45,Placements,Does the college have a placement cell?,Yes. The Training and Placement Cell arranges campus drives and conducts aptitude and interview training from the third year.
+46,Placements,What was the highest package offered in campus placements?,"The highest package in the 2025-26 placement season was INR 18 lakh per annum."
+47,Placements,What was the average placement package?,"The average package in the 2025-26 placement season was INR 4.8 lakh per annum."
+48,Placements,Which companies visit for campus recruitment?,"Recruiters include software services, electronics, manufacturing and construction companies. The current list is available at the Training and Placement Cell."
+49,Placements,Who is eligible for campus placements?,Final-year students with a CGPA of at least 6.0 and no active backlogs are eligible.
+50,Facilities,Is there a canteen on campus?,Yes. The canteen is open from 8:00 AM to 6:00 PM on working days.
+51,Facilities,What sports facilities are available?,"The campus has a cricket ground, courts for basketball and volleyball, an indoor badminton hall and a gymnasium."
+52,Facilities,Is medical help available on campus?,A health centre with a full-time nurse is open during college hours. A doctor visits on Monday and Thursday afternoons.
+53,Facilities,Is Wi-Fi available on campus?,Yes. Students can use campus Wi-Fi in academic blocks and the library after registering their device with the IT help desk.
+54,Student Life,What student clubs are there?,"Students can join the coding, robotics, literary, photography, cultural and National Service Scheme clubs."
+55,Student Life,What is the annual college festival?,The annual technical and cultural festival is called Spandana and is held in February.
+56,Student Life,Is there a dress code?,Students must wear formal or neat casual clothing and carry their identity card. A uniform is required in workshops and laboratories.
+57,Student Life,What is the policy on ragging?,Ragging is strictly prohibited. Complaints can be made to the Anti-Ragging Committee and offenders face suspension or expulsion.
+58,Administration,How do I get a bonafide certificate?,Apply at the front office with your identity card. The certificate is issued within two working days.
+59,Administration,How do I replace a lost identity card?,Submit a written application to the administration office and pay INR 200. A new card is issued within one week.
+60,Administration,How can I raise a grievance?,Submit a complaint to the Student Grievance Cell through the student portal or in the drop box near the Administration Block.
+61,Fees,What is the annual tuition fee for B.Tech?,The annual B.Tech tuition fee is INR 95000.
+62,Library,What are the library timings?,The central library is open from 8:30 AM to 8:00 PM on working days and from 9:00 AM to 1:00 PM on Sundays.
+63,Hostel,What is the hostel fee?,"The annual hostel fee, including meals, is INR 75000."
+64,Facilities,Is there an ATM on campus?,
+65,Transport,,Bus passes are issued at the transport office.
